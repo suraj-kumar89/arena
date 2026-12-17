@@ -3,7 +3,7 @@
 import { useEffect } from 'react';
 
 // Every valid form submission goes here. The thank you page fires the conversion.
-const THANK_YOU_URL = '/lp/thank-you/';
+const THANK_YOU_URL = '/thank-you/';
 const UTM_KEYS = [
   'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'utm_id',
   'keyword', 'matchtype', 'campaignid', 'adgroupid', 'device', 'gclid', 'fbclid',
@@ -15,12 +15,29 @@ const UTM_KEYS = [
  * The visitor only moves to the thank you page once this succeeds.
  */
 async function sendLead(data) {
-  const res = await fetch('/api/lead/', {
+  const hutk = document.cookie
+    .split('; ')
+    .find((cookie) => cookie.startsWith('hubspotutk='))
+    ?.split('=')
+    .slice(1)
+    .join('=');
+
+  const res = await fetch('/api/lead', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ ...data, page_url: window.location.href, referrer: document.referrer }),
+    body: JSON.stringify({
+      ...data,
+      hutk: hutk || '',
+      page_url: window.location.href,
+      referrer: document.referrer,
+    }),
   });
-  if (!res.ok) throw new Error('Lead not sent');
+
+  if (!res.ok) {
+    throw new Error('Lead submission failed');
+  }
+
+  return res.json();
 }
 
 export default function LandingScripts() {
