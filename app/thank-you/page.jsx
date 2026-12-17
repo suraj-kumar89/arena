@@ -9,7 +9,14 @@ export default function ThankYou() {
   return (
     <div className="ty-page">
       <div>
-        <header><div className="wrap"><img src="/arena-logo.png" alt="Arena Animation Naranpura, Satellite, Bopal" width={238} height={73} /></div></header>
+        <header><div className="wrap"><a href="/" aria-label="Arena Animation Home">
+          <img
+            src="/arena-logo.png"
+            alt="Arena Animation Naranpura, Satellite, Bopal"
+            width={238}
+            height={73}
+          />
+        </a></div></header>
         <main>
           <section className="hero">
             <div className="wrap">
