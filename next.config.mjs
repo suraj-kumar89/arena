@@ -1,8 +1,14 @@
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  trailingSlash: true,
   async redirects() {
-    return [{ source: '/', destination: '/lp/video-editing-course-ahmedabad/', permanent: false }];
+    return [
+      {
+        source: "/lp/video-editing-course-ahmedabad",
+        destination: "/",
+        permanent: true,
+      },
+    ];
   },
 };
 

@@ -1,5 +1,5 @@
 import './landing.css';
-import LandingScripts from '@/components/LandingScripts';
+import LandingScripts from '../../../components/LandingScripts';
 
 export const metadata = {
   title: 'Video Editing Course in Ahmedabad | Arena Animation',
