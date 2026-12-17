@@ -14,7 +14,14 @@ export default function VideoEditingCourseAhmedabad() {
       <div>
         <header>
           <div className="wrap">
-            <img src="/arena-logo.png" alt="Arena Animation Naranpura, Satellite, Bopal" width={238} height={73} />
+            <a href="/" aria-label="Arena Animation Home">
+              <img
+                src="/arena-logo.png"
+                alt="Arena Animation Naranpura, Satellite, Bopal"
+                width={238}
+                height={73}
+              />
+            </a>
             <div className="hcall">
               <button className="ph" type="button" data-call>
                 <svg width={16} height={16} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" /></svg>
@@ -26,7 +33,7 @@ export default function VideoEditingCourseAhmedabad() {
         </header>
         <main>
           <section className="hero" id="enquire">
-            <span className="tag" style={{top: 46, right: '47%', transform: 'rotate(-8deg)'}}>Premiere Pro</span>
+            <span className="tag" style={{ top: 46, right: '47%', transform: 'rotate(-8deg)' }}>Premiere Pro</span>
             <div className="wrap">
               <div>
                 <span className="pill"><svg width={15} height={15} viewBox="0 0 24 24" fill="none" stroke="#E1372D" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" /><circle cx={12} cy={10} r="2.5" /></svg><b>Admissions open</b></span>
@@ -39,10 +46,10 @@ export default function VideoEditingCourseAhmedabad() {
                 </ul>
                 <div className="timeline" aria-hidden="true">
                   <div className="tl-top"><div className="tl-dots"><b /><b /><b /></div><span>student_project_final.prproj</span><span>00:01:24:12</span></div>
-                  <div className="track"><span className="lbl">T1</span><span className="gap" style={{width: '18%'}} /><span className="t1" style={{width: '22%'}} /><span className="gap" style={{width: '52%'}} /></div>
-                  <div className="track"><span className="lbl">V2</span><span className="gap" style={{width: '8%'}} /><span className="v2" style={{width: '30%'}} /><span className="gap" style={{width: '14%'}} /><span className="v2" style={{width: '36%'}} /></div>
-                  <div className="track"><span className="lbl">V1</span><span className="v1" style={{width: '24%'}} /><span className="v3" style={{width: '20%'}} /><span className="v1" style={{width: '28%'}} /><span className="v3" style={{width: '20%'}} /></div>
-                  <div className="track"><span className="lbl">A1</span><span className="a1 wave" style={{width: '58%'}} /><span className="a2 wave" style={{width: '34%'}} /></div>
+                  <div className="track"><span className="lbl">T1</span><span className="gap" style={{ width: '18%' }} /><span className="t1" style={{ width: '22%' }} /><span className="gap" style={{ width: '52%' }} /></div>
+                  <div className="track"><span className="lbl">V2</span><span className="gap" style={{ width: '8%' }} /><span className="v2" style={{ width: '30%' }} /><span className="gap" style={{ width: '14%' }} /><span className="v2" style={{ width: '36%' }} /></div>
+                  <div className="track"><span className="lbl">V1</span><span className="v1" style={{ width: '24%' }} /><span className="v3" style={{ width: '20%' }} /><span className="v1" style={{ width: '28%' }} /><span className="v3" style={{ width: '20%' }} /></div>
+                  <div className="track"><span className="lbl">A1</span><span className="a1 wave" style={{ width: '58%' }} /><span className="a2 wave" style={{ width: '34%' }} /></div>
                   <div className="playhead" />
                 </div>
               </div>
@@ -80,77 +87,77 @@ export default function VideoEditingCourseAhmedabad() {
           <section className="brands">
             <div className="wrap">
               <p>Our students have had opportunities with leading companies</p>
-              
-<div className="marquee">
-  <div className="ltrack">
-    <img src="/lp/logos/amazon.webp" alt="Amazon" style={{ '--h': '44px' }} width={319} height={96} loading="lazy" />
-    <img src="/lp/logos/lt.webp" alt="L&T" style={{ '--h': '52px' }} width={96} height={96} loading="lazy" />
-    <img src="/lp/logos/network18.webp" alt="Network18" style={{ '--h': '37px' }} width={418} height={96} loading="lazy" />
-    <img src="/lp/logos/byjus.webp" alt="Byju's" style={{ '--h': '44px' }} width={331} height={96} loading="lazy" />
-    <img src="/lp/logos/technicolor.webp" alt="Technicolor" style={{ '--h': '44px' }} width={253} height={96} loading="lazy" />
-    <img src="/lp/logos/prime-focus.webp" alt="Prime Focus Technologies" style={{ '--h': '44px' }} width={331} height={96} loading="lazy" />
-    <img src="/lp/logos/phantomfx.webp" alt="PhantomFX" style={{ '--h': '44px' }} width={292} height={96} loading="lazy" />
-    <img src="/lp/logos/boult.webp" alt="Boult Audio" style={{ '--h': '52px' }} width={129} height={96} loading="lazy" />
-    <img src="/lp/logos/cimpress.webp" alt="Cimpress" style={{ '--h': '26px' }} width={221} height={36} loading="lazy" />
-    <img src="/lp/logos/spyne.webp" alt="Spyne" style={{ '--h': '39px' }} width={393} height={96} loading="lazy" />
-    <img src="/lp/logos/prana.webp" alt="Prana Studios" style={{ '--h': '44px' }} width={221} height={96} loading="lazy" />
-    <img src="/lp/logos/lakshya.webp" alt="Lakshya Digital" style={{ '--h': '44px' }} width={276} height={96} loading="lazy" />
-    <img src="/lp/logos/tatvic.webp" alt="Tatvic" style={{ '--h': '44px' }} width={317} height={96} loading="lazy" />
-    <img src="/lp/logos/affinityx.webp" alt="AffinityX" style={{ '--h': '34px' }} width={455} height={96} loading="lazy" />
-    <img src="/lp/logos/bayport.webp" alt="Group Bayport" style={{ '--h': '44px' }} width={343} height={96} loading="lazy" />
-    <img src="/lp/logos/singarajan.webp" alt="Singarajan VFX" style={{ '--h': '44px' }} width={291} height={96} loading="lazy" />
-    <img src="/lp/logos/prismart.webp" alt="Prismart Productions" style={{ '--h': '44px' }} width={341} height={96} loading="lazy" />
-    <img src="/lp/logos/mayabious.webp" alt="Mayabious Art" style={{ '--h': '42px' }} width={368} height={96} loading="lazy" />
-    <img src="/lp/logos/folks.webp" alt="Folks VFX" style={{ '--h': '52px' }} width={137} height={96} loading="lazy" />
-    <img src="/lp/logos/vibgyor.webp" alt="Vibgyor Studios" style={{ '--h': '44px' }} width={335} height={92} loading="lazy" />
-    <img src="/lp/logos/s-films.webp" alt="S Films" style={{ '--h': '52px' }} width={132} height={96} loading="lazy" />
-    <img src="/lp/logos/zvky.webp" alt="ZVKY Design" style={{ '--h': '44px' }} width={255} height={96} loading="lazy" />
-    <img src="/lp/logos/srv-media.webp" alt="SRV Media" style={{ '--h': '44px' }} width={229} height={96} loading="lazy" />
-    <img src="/lp/logos/uniplay.webp" alt="Uniplay Digital" style={{ '--h': '44px' }} width={277} height={94} loading="lazy" />
-    <img src="/lp/logos/airvision.webp" alt="Airvision" style={{ '--h': '23px' }} width={670} height={96} loading="lazy" />
-    <img src="/lp/logos/todquest.webp" alt="Todquest Enterprises" style={{ '--h': '42px' }} width={366} height={96} loading="lazy" />
-    <img src="/lp/logos/redefine.webp" alt="Redefine" style={{ '--h': '44px' }} width={332} height={96} loading="lazy" />
-    <img src="/lp/logos/sparrow.webp" alt="Sparrow" style={{ '--h': '41px' }} width={375} height={96} loading="lazy" />
-    <img src="/lp/logos/bot.webp" alt="Bot" style={{ '--h': '52px' }} width={76} height={96} loading="lazy" />
 
-    {/* Duplicate logos for seamless marquee animation */}
-    <span aria-hidden="true" style={{ display: 'contents' }}>
-      <img src="/lp/logos/amazon.webp" alt="" style={{ '--h': '44px' }} width={319} height={96} loading="lazy" />
-      <img src="/lp/logos/lt.webp" alt="" style={{ '--h': '52px' }} width={96} height={96} loading="lazy" />
-      <img src="/lp/logos/network18.webp" alt="" style={{ '--h': '37px' }} width={418} height={96} loading="lazy" />
-      <img src="/lp/logos/byjus.webp" alt="" style={{ '--h': '44px' }} width={331} height={96} loading="lazy" />
-      <img src="/lp/logos/technicolor.webp" alt="" style={{ '--h': '44px' }} width={253} height={96} loading="lazy" />
-      <img src="/lp/logos/prime-focus.webp" alt="" style={{ '--h': '44px' }} width={331} height={96} loading="lazy" />
-      <img src="/lp/logos/phantomfx.webp" alt="" style={{ '--h': '44px' }} width={292} height={96} loading="lazy" />
-      <img src="/lp/logos/boult.webp" alt="" style={{ '--h': '52px' }} width={129} height={96} loading="lazy" />
-      <img src="/lp/logos/cimpress.webp" alt="" style={{ '--h': '26px' }} width={221} height={36} loading="lazy" />
-      <img src="/lp/logos/spyne.webp" alt="" style={{ '--h': '39px' }} width={393} height={96} loading="lazy" />
-      <img src="/lp/logos/prana.webp" alt="" style={{ '--h': '44px' }} width={221} height={96} loading="lazy" />
-      <img src="/lp/logos/lakshya.webp" alt="" style={{ '--h': '44px' }} width={276} height={96} loading="lazy" />
-      <img src="/lp/logos/tatvic.webp" alt="" style={{ '--h': '44px' }} width={317} height={96} loading="lazy" />
-      <img src="/lp/logos/affinityx.webp" alt="" style={{ '--h': '34px' }} width={455} height={96} loading="lazy" />
-      <img src="/lp/logos/bayport.webp" alt="" style={{ '--h': '44px' }} width={343} height={96} loading="lazy" />
-      <img src="/lp/logos/singarajan.webp" alt="" style={{ '--h': '44px' }} width={291} height={96} loading="lazy" />
-      <img src="/lp/logos/prismart.webp" alt="" style={{ '--h': '44px' }} width={341} height={96} loading="lazy" />
-      <img src="/lp/logos/mayabious.webp" alt="" style={{ '--h': '42px' }} width={368} height={96} loading="lazy" />
-      <img src="/lp/logos/folks.webp" alt="" style={{ '--h': '52px' }} width={137} height={96} loading="lazy" />
-      <img src="/lp/logos/vibgyor.webp" alt="" style={{ '--h': '44px' }} width={335} height={92} loading="lazy" />
-      <img src="/lp/logos/s-films.webp" alt="" style={{ '--h': '52px' }} width={132} height={96} loading="lazy" />
-      <img src="/lp/logos/zvky.webp" alt="" style={{ '--h': '44px' }} width={255} height={96} loading="lazy" />
-      <img src="/lp/logos/srv-media.webp" alt="" style={{ '--h': '44px' }} width={229} height={96} loading="lazy" />
-      <img src="/lp/logos/uniplay.webp" alt="" style={{ '--h': '44px' }} width={277} height={94} loading="lazy" />
-      <img src="/lp/logos/airvision.webp" alt="" style={{ '--h': '23px' }} width={670} height={96} loading="lazy" />
-      <img src="/lp/logos/todquest.webp" alt="" style={{ '--h': '42px' }} width={366} height={96} loading="lazy" />
-      <img src="/lp/logos/redefine.webp" alt="" style={{ '--h': '44px' }} width={332} height={96} loading="lazy" />
-      <img src="/lp/logos/sparrow.webp" alt="" style={{ '--h': '41px' }} width={375} height={96} loading="lazy" />
-      <img src="/lp/logos/bot.webp" alt="" style={{ '--h': '52px' }} width={76} height={96} loading="lazy" />
-    </span>
-  </div>
-</div>
+              <div className="marquee">
+                <div className="ltrack">
+                  <img src="/lp/logos/amazon.webp" alt="Amazon" style={{ '--h': '44px' }} width={319} height={96} loading="lazy" />
+                  <img src="/lp/logos/lt.webp" alt="L&T" style={{ '--h': '52px' }} width={96} height={96} loading="lazy" />
+                  <img src="/lp/logos/network18.webp" alt="Network18" style={{ '--h': '37px' }} width={418} height={96} loading="lazy" />
+                  <img src="/lp/logos/byjus.webp" alt="Byju's" style={{ '--h': '44px' }} width={331} height={96} loading="lazy" />
+                  <img src="/lp/logos/technicolor.webp" alt="Technicolor" style={{ '--h': '44px' }} width={253} height={96} loading="lazy" />
+                  <img src="/lp/logos/prime-focus.webp" alt="Prime Focus Technologies" style={{ '--h': '44px' }} width={331} height={96} loading="lazy" />
+                  <img src="/lp/logos/phantomfx.webp" alt="PhantomFX" style={{ '--h': '44px' }} width={292} height={96} loading="lazy" />
+                  <img src="/lp/logos/boult.webp" alt="Boult Audio" style={{ '--h': '52px' }} width={129} height={96} loading="lazy" />
+                  <img src="/lp/logos/cimpress.webp" alt="Cimpress" style={{ '--h': '26px' }} width={221} height={36} loading="lazy" />
+                  <img src="/lp/logos/spyne.webp" alt="Spyne" style={{ '--h': '39px' }} width={393} height={96} loading="lazy" />
+                  <img src="/lp/logos/prana.webp" alt="Prana Studios" style={{ '--h': '44px' }} width={221} height={96} loading="lazy" />
+                  <img src="/lp/logos/lakshya.webp" alt="Lakshya Digital" style={{ '--h': '44px' }} width={276} height={96} loading="lazy" />
+                  <img src="/lp/logos/tatvic.webp" alt="Tatvic" style={{ '--h': '44px' }} width={317} height={96} loading="lazy" />
+                  <img src="/lp/logos/affinityx.webp" alt="AffinityX" style={{ '--h': '34px' }} width={455} height={96} loading="lazy" />
+                  <img src="/lp/logos/bayport.webp" alt="Group Bayport" style={{ '--h': '44px' }} width={343} height={96} loading="lazy" />
+                  <img src="/lp/logos/singarajan.webp" alt="Singarajan VFX" style={{ '--h': '44px' }} width={291} height={96} loading="lazy" />
+                  <img src="/lp/logos/prismart.webp" alt="Prismart Productions" style={{ '--h': '44px' }} width={341} height={96} loading="lazy" />
+                  <img src="/lp/logos/mayabious.webp" alt="Mayabious Art" style={{ '--h': '42px' }} width={368} height={96} loading="lazy" />
+                  <img src="/lp/logos/folks.webp" alt="Folks VFX" style={{ '--h': '52px' }} width={137} height={96} loading="lazy" />
+                  <img src="/lp/logos/vibgyor.webp" alt="Vibgyor Studios" style={{ '--h': '44px' }} width={335} height={92} loading="lazy" />
+                  <img src="/lp/logos/s-films.webp" alt="S Films" style={{ '--h': '52px' }} width={132} height={96} loading="lazy" />
+                  <img src="/lp/logos/zvky.webp" alt="ZVKY Design" style={{ '--h': '44px' }} width={255} height={96} loading="lazy" />
+                  <img src="/lp/logos/srv-media.webp" alt="SRV Media" style={{ '--h': '44px' }} width={229} height={96} loading="lazy" />
+                  <img src="/lp/logos/uniplay.webp" alt="Uniplay Digital" style={{ '--h': '44px' }} width={277} height={94} loading="lazy" />
+                  <img src="/lp/logos/airvision.webp" alt="Airvision" style={{ '--h': '23px' }} width={670} height={96} loading="lazy" />
+                  <img src="/lp/logos/todquest.webp" alt="Todquest Enterprises" style={{ '--h': '42px' }} width={366} height={96} loading="lazy" />
+                  <img src="/lp/logos/redefine.webp" alt="Redefine" style={{ '--h': '44px' }} width={332} height={96} loading="lazy" />
+                  <img src="/lp/logos/sparrow.webp" alt="Sparrow" style={{ '--h': '41px' }} width={375} height={96} loading="lazy" />
+                  <img src="/lp/logos/bot.webp" alt="Bot" style={{ '--h': '52px' }} width={76} height={96} loading="lazy" />
+
+                  {/* Duplicate logos for seamless marquee animation */}
+                  <span aria-hidden="true" style={{ display: 'contents' }}>
+                    <img src="/lp/logos/amazon.webp" alt="" style={{ '--h': '44px' }} width={319} height={96} loading="lazy" />
+                    <img src="/lp/logos/lt.webp" alt="" style={{ '--h': '52px' }} width={96} height={96} loading="lazy" />
+                    <img src="/lp/logos/network18.webp" alt="" style={{ '--h': '37px' }} width={418} height={96} loading="lazy" />
+                    <img src="/lp/logos/byjus.webp" alt="" style={{ '--h': '44px' }} width={331} height={96} loading="lazy" />
+                    <img src="/lp/logos/technicolor.webp" alt="" style={{ '--h': '44px' }} width={253} height={96} loading="lazy" />
+                    <img src="/lp/logos/prime-focus.webp" alt="" style={{ '--h': '44px' }} width={331} height={96} loading="lazy" />
+                    <img src="/lp/logos/phantomfx.webp" alt="" style={{ '--h': '44px' }} width={292} height={96} loading="lazy" />
+                    <img src="/lp/logos/boult.webp" alt="" style={{ '--h': '52px' }} width={129} height={96} loading="lazy" />
+                    <img src="/lp/logos/cimpress.webp" alt="" style={{ '--h': '26px' }} width={221} height={36} loading="lazy" />
+                    <img src="/lp/logos/spyne.webp" alt="" style={{ '--h': '39px' }} width={393} height={96} loading="lazy" />
+                    <img src="/lp/logos/prana.webp" alt="" style={{ '--h': '44px' }} width={221} height={96} loading="lazy" />
+                    <img src="/lp/logos/lakshya.webp" alt="" style={{ '--h': '44px' }} width={276} height={96} loading="lazy" />
+                    <img src="/lp/logos/tatvic.webp" alt="" style={{ '--h': '44px' }} width={317} height={96} loading="lazy" />
+                    <img src="/lp/logos/affinityx.webp" alt="" style={{ '--h': '34px' }} width={455} height={96} loading="lazy" />
+                    <img src="/lp/logos/bayport.webp" alt="" style={{ '--h': '44px' }} width={343} height={96} loading="lazy" />
+                    <img src="/lp/logos/singarajan.webp" alt="" style={{ '--h': '44px' }} width={291} height={96} loading="lazy" />
+                    <img src="/lp/logos/prismart.webp" alt="" style={{ '--h': '44px' }} width={341} height={96} loading="lazy" />
+                    <img src="/lp/logos/mayabious.webp" alt="" style={{ '--h': '42px' }} width={368} height={96} loading="lazy" />
+                    <img src="/lp/logos/folks.webp" alt="" style={{ '--h': '52px' }} width={137} height={96} loading="lazy" />
+                    <img src="/lp/logos/vibgyor.webp" alt="" style={{ '--h': '44px' }} width={335} height={92} loading="lazy" />
+                    <img src="/lp/logos/s-films.webp" alt="" style={{ '--h': '52px' }} width={132} height={96} loading="lazy" />
+                    <img src="/lp/logos/zvky.webp" alt="" style={{ '--h': '44px' }} width={255} height={96} loading="lazy" />
+                    <img src="/lp/logos/srv-media.webp" alt="" style={{ '--h': '44px' }} width={229} height={96} loading="lazy" />
+                    <img src="/lp/logos/uniplay.webp" alt="" style={{ '--h': '44px' }} width={277} height={94} loading="lazy" />
+                    <img src="/lp/logos/airvision.webp" alt="" style={{ '--h': '23px' }} width={670} height={96} loading="lazy" />
+                    <img src="/lp/logos/todquest.webp" alt="" style={{ '--h': '42px' }} width={366} height={96} loading="lazy" />
+                    <img src="/lp/logos/redefine.webp" alt="" style={{ '--h': '44px' }} width={332} height={96} loading="lazy" />
+                    <img src="/lp/logos/sparrow.webp" alt="" style={{ '--h': '41px' }} width={375} height={96} loading="lazy" />
+                    <img src="/lp/logos/bot.webp" alt="" style={{ '--h': '52px' }} width={76} height={96} loading="lazy" />
+                  </span>
+                </div>
+              </div>
 
             </div>
           </section>
-          <section style={{paddingTop: 20}}>
+          <section style={{ paddingTop: 20 }}>
             <div className="wrap">
               <div className="head">
                 <div><span className="eyebrow">What you will learn</span><h2>Inside the video editing course</h2></div>
@@ -180,7 +187,7 @@ export default function VideoEditingCourseAhmedabad() {
           </section>
           <section className="who">
             <div className="wrap">
-              <div className="center" style={{marginBottom: 40}}><span className="eyebrow">Who this course is for</span><h2>No prior experience needed</h2><p className="lead">If you love videos and want to make them for a living, you can start here.</p></div>
+              <div className="center" style={{ marginBottom: 40 }}><span className="eyebrow">Who this course is for</span><h2>No prior experience needed</h2><p className="lead">If you love videos and want to make them for a living, you can start here.</p></div>
               <div className="grid g4">
                 <div className="card"><div className="ico"><svg width={24} height={24} viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth={2}><path d="M22 10L12 5 2 10l10 5 10-5z" /><path d="M6 12v5c3 2 9 2 12 0v-5" /></svg></div><h3>Students after 10th or 12th</h3><p>Start a creative career early with a skill that is in demand.</p></div>
                 <div className="card"><div className="ico"><svg width={24} height={24} viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth={2}><circle cx={12} cy={8} r={4} /><path d="M4 21c1-4 4-6 8-6s7 2 8 6" /></svg></div><h3>Graduates</h3><p>Turn your degree into a job ready creative profile.</p></div>
@@ -205,9 +212,9 @@ export default function VideoEditingCourseAhmedabad() {
               </div>
             </div>
           </section>
-          <section style={{paddingTop: 0}}>
+          <section style={{ paddingTop: 0 }}>
             <div className="wrap">
-              <div className="center" style={{marginBottom: 40}}><span className="eyebrow">Your portfolio</span><h2>Projects you will create</h2><p className="lead">You leave the course with real work to show, not just a certificate.</p></div>
+              <div className="center" style={{ marginBottom: 40 }}><span className="eyebrow">Your portfolio</span><h2>Projects you will create</h2><p className="lead">You leave the course with real work to show, not just a certificate.</p></div>
               <div className="projs">
                 <div className="pj"><div className="pj-top"><span className="pj-shape v" aria-hidden="true" /><span className="pj-fmt">Reel, 9:16</span></div><h3>Brand reel</h3><p>Cut a short reel for a local brand, with captions, music and a strong opening.</p><ul><li>A hook in the first 3 seconds</li><li>Animated captions</li><li>Cutting to the beat</li></ul><div className="pj-tools"><small>Made in</small><span className="ic pr">Pr</span><span className="ic ae">Ae</span></div></div>
                 <div className="pj"><div className="pj-top"><span className="pj-shape h" aria-hidden="true" /><span className="pj-fmt">YouTube, 16:9</span></div><h3>YouTube video</h3><p>Edit a long form video from raw footage, with b roll, graphics and a thumbnail.</p><ul><li>B roll and multicam edits</li><li>Titles and lower thirds</li><li>Thumbnail design</li></ul><div className="pj-tools"><small>Made in</small><span className="ic pr">Pr</span><span className="ic ps">Ps</span><span className="ic au">Au</span></div></div>
@@ -219,7 +226,7 @@ export default function VideoEditingCourseAhmedabad() {
           <section className="place">
             <div className="wrap">
               <div className="head">
-                <div><span className="eyebrow" style={{color: 'var(--yellow)'}}>Placement assistance</span><h2>From classroom to first job</h2></div>
+                <div><span className="eyebrow" style={{ color: 'var(--yellow)' }}>Placement assistance</span><h2>From classroom to first job</h2></div>
                 <p className="lead">Our placement team works with you until you are ready for interviews.</p>
               </div>
               <div className="grid g3 steps">
@@ -241,132 +248,132 @@ export default function VideoEditingCourseAhmedabad() {
               </div>
             </div>
           </section>
-        
-<section id="stories">
-  <div className="wrap">
-    <div className="center" style={{ marginBottom: 40 }}>
-      <span className="eyebrow">Student stories</span>
-      <h2>Hear it from our students</h2>
-      <p className="lead">
-        Arena students on what they learned and where it took them.
-      </p>
-    </div>
 
-    <div className="vids" id="vids">
-      <a
-        className="vcard"
-        data-yt="4ze6I6SeC5s"
-        style={{ textDecoration: 'none', color: 'inherit' }}
-        href="https://www.youtube.com/shorts/4ze6I6SeC5s"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div className="yt ph">
-          <img
-            src="https://i.ytimg.com/vi/4ze6I6SeC5s/oardefault.jpg"
-            alt=""
-            loading="lazy"
-            data-hide-broken={1}
-          />
-          <span className="play">
-            <svg width={26} height={26} viewBox="0 0 24 24">
-              <path d="M7 4l13 8-13 8z" fill="#fff" />
-            </svg>
-          </span>
-        </div>
-        <div className="vmeta">
-          <h3>Student testimonial</h3>
-          <p>Watch on YouTube</p>
-        </div>
-      </a>
+          <section id="stories">
+            <div className="wrap">
+              <div className="center" style={{ marginBottom: 40 }}>
+                <span className="eyebrow">Student stories</span>
+                <h2>Hear it from our students</h2>
+                <p className="lead">
+                  Arena students on what they learned and where it took them.
+                </p>
+              </div>
 
-      <a
-        className="vcard"
-        data-yt="d6ZwkKpLOX8"
-        style={{ textDecoration: 'none', color: 'inherit' }}
-        href="https://www.youtube.com/shorts/d6ZwkKpLOX8"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div className="yt ph">
-          <img
-            src="https://i.ytimg.com/vi/d6ZwkKpLOX8/oardefault.jpg"
-            alt=""
-            loading="lazy"
-            data-hide-broken={1}
-          />
-          <span className="play">
-            <svg width={26} height={26} viewBox="0 0 24 24">
-              <path d="M7 4l13 8-13 8z" fill="#fff" />
-            </svg>
-          </span>
-        </div>
-        <div className="vmeta">
-          <h3>Student testimonial</h3>
-          <p>Watch on YouTube</p>
-        </div>
-      </a>
+              <div className="vids" id="vids">
+                <a
+                  className="vcard"
+                  data-yt="4ze6I6SeC5s"
+                  style={{ textDecoration: 'none', color: 'inherit' }}
+                  href="https://www.youtube.com/shorts/4ze6I6SeC5s"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div className="yt ph">
+                    <img
+                      src="https://i.ytimg.com/vi/4ze6I6SeC5s/oardefault.jpg"
+                      alt=""
+                      loading="lazy"
+                      data-hide-broken={1}
+                    />
+                    <span className="play">
+                      <svg width={26} height={26} viewBox="0 0 24 24">
+                        <path d="M7 4l13 8-13 8z" fill="#fff" />
+                      </svg>
+                    </span>
+                  </div>
+                  <div className="vmeta">
+                    <h3>Student testimonial</h3>
+                    <p>Watch on YouTube</p>
+                  </div>
+                </a>
 
-      <a
-        className="vcard"
-        data-yt="4OPFFXc29hk"
-        style={{ textDecoration: 'none', color: 'inherit' }}
-        href="https://www.youtube.com/shorts/4OPFFXc29hk"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div className="yt ph">
-          <img
-            src="https://i.ytimg.com/vi/4OPFFXc29hk/oardefault.jpg"
-            alt=""
-            loading="lazy"
-            data-hide-broken={1}
-          />
-          <span className="play">
-            <svg width={26} height={26} viewBox="0 0 24 24">
-              <path d="M7 4l13 8-13 8z" fill="#fff" />
-            </svg>
-          </span>
-        </div>
-        <div className="vmeta">
-          <h3>Student testimonial</h3>
-          <p>Watch on YouTube</p>
-        </div>
-      </a>
+                <a
+                  className="vcard"
+                  data-yt="d6ZwkKpLOX8"
+                  style={{ textDecoration: 'none', color: 'inherit' }}
+                  href="https://www.youtube.com/shorts/d6ZwkKpLOX8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div className="yt ph">
+                    <img
+                      src="https://i.ytimg.com/vi/d6ZwkKpLOX8/oardefault.jpg"
+                      alt=""
+                      loading="lazy"
+                      data-hide-broken={1}
+                    />
+                    <span className="play">
+                      <svg width={26} height={26} viewBox="0 0 24 24">
+                        <path d="M7 4l13 8-13 8z" fill="#fff" />
+                      </svg>
+                    </span>
+                  </div>
+                  <div className="vmeta">
+                    <h3>Student testimonial</h3>
+                    <p>Watch on YouTube</p>
+                  </div>
+                </a>
 
-      <a
-        className="vcard"
-        data-yt="zR_Cqxzvl2E"
-        style={{ textDecoration: 'none', color: 'inherit' }}
-        href="https://www.youtube.com/shorts/zR_Cqxzvl2E"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div className="yt ph">
-          <img
-            src="https://i.ytimg.com/vi/zR_Cqxzvl2E/oardefault.jpg"
-            alt=""
-            loading="lazy"
-            data-hide-broken={1}
-          />
-          <span className="play">
-            <svg width={26} height={26} viewBox="0 0 24 24">
-              <path d="M7 4l13 8-13 8z" fill="#fff" />
-            </svg>
-          </span>
-        </div>
-        <div className="vmeta">
-          <h3>Student testimonial</h3>
-          <p>Watch on YouTube</p>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
+                <a
+                  className="vcard"
+                  data-yt="4OPFFXc29hk"
+                  style={{ textDecoration: 'none', color: 'inherit' }}
+                  href="https://www.youtube.com/shorts/4OPFFXc29hk"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div className="yt ph">
+                    <img
+                      src="https://i.ytimg.com/vi/4OPFFXc29hk/oardefault.jpg"
+                      alt=""
+                      loading="lazy"
+                      data-hide-broken={1}
+                    />
+                    <span className="play">
+                      <svg width={26} height={26} viewBox="0 0 24 24">
+                        <path d="M7 4l13 8-13 8z" fill="#fff" />
+                      </svg>
+                    </span>
+                  </div>
+                  <div className="vmeta">
+                    <h3>Student testimonial</h3>
+                    <p>Watch on YouTube</p>
+                  </div>
+                </a>
+
+                <a
+                  className="vcard"
+                  data-yt="zR_Cqxzvl2E"
+                  style={{ textDecoration: 'none', color: 'inherit' }}
+                  href="https://www.youtube.com/shorts/zR_Cqxzvl2E"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div className="yt ph">
+                    <img
+                      src="https://i.ytimg.com/vi/zR_Cqxzvl2E/oardefault.jpg"
+                      alt=""
+                      loading="lazy"
+                      data-hide-broken={1}
+                    />
+                    <span className="play">
+                      <svg width={26} height={26} viewBox="0 0 24 24">
+                        <path d="M7 4l13 8-13 8z" fill="#fff" />
+                      </svg>
+                    </span>
+                  </div>
+                  <div className="vmeta">
+                    <h3>Student testimonial</h3>
+                    <p>Watch on YouTube</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </section>
 
           <section className="exp">
             <div className="wrap">
-              <div className="center" style={{marginBottom: 40}}><span className="eyebrow">Why Arena Animation</span><h2>How you learn at Arena</h2></div>
+              <div className="center" style={{ marginBottom: 40 }}><span className="eyebrow">Why Arena Animation</span><h2>How you learn at Arena</h2></div>
               <div className="why">
                 <div><span className="ic"><svg width={26} height={26} viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth={2} strokeLinecap="round"><rect x={2} y={4} width={20} height={13} rx={2} /><path d="M8 21h8M12 17v4" /></svg></span><h3>Hands on in the lab</h3><p>Most of your time is spent editing, not listening to lectures.</p></div>
                 <div><span className="ic"><svg width={26} height={26} viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth={2}><circle cx={12} cy={8} r={4} /><path d="M4 21c1-4 4-6 8-6s7 2 8 6" /></svg></span><h3>Industry expert faculty</h3><p>Learn from people who edit for a living.</p></div>
@@ -375,12 +382,12 @@ export default function VideoEditingCourseAhmedabad() {
               </div>
             </div>
           </section>
-          <section className="fees" style={{paddingTop: 88}}>
+          <section className="fees" style={{ paddingTop: 88 }}>
             <div className="wrap">
               <div className="band">
                 <div>
                   <h2>Video editing course fees</h2>
-                  <p style={{fontSize: 18}}>Fees, batch timings and payment options are explained in your free counselling session.</p>
+                  <p style={{ fontSize: 18 }}>Fees, batch timings and payment options are explained in your free counselling session.</p>
                   <ul>
                     <li><svg width={20} height={20} viewBox="0 0 24 24"><circle cx={12} cy={12} r={12} fill="#fff" /><path d="M7 12.5l3.2 3L17 8.8" stroke="#E1372D" strokeWidth="2.6" fill="none" strokeLinecap="round" /></svg>Student loan options to finance your course</li>
                     <li><svg width={20} height={20} viewBox="0 0 24 24"><circle cx={12} cy={12} r={12} fill="#fff" /><path d="M7 12.5l3.2 3L17 8.8" stroke="#E1372D" strokeWidth="2.6" fill="none" strokeLinecap="round" /></svg>Free career counselling before you enrol</li>
@@ -390,9 +397,9 @@ export default function VideoEditingCourseAhmedabad() {
               </div>
             </div>
           </section>
-          <section style={{paddingTop: 0}}>
+          <section style={{ paddingTop: 0 }}>
             <div className="wrap">
-              <div className="center" style={{marginBottom: 24}}><span className="eyebrow">FAQs</span><h2>Questions students ask</h2></div>
+              <div className="center" style={{ marginBottom: 24 }}><span className="eyebrow">FAQs</span><h2>Questions students ask</h2></div>
               <div className="faq">
                 <details open><summary>Do I need any experience to join the video editing course?</summary><p>No. The course starts from the basics. A love for videos and a willingness to practise is enough.</p></details>
                 <details><summary>Can I join after 10th or 12th?</summary><p>Yes. Students can join after 10th or 12th, and graduates and working professionals are welcome too.</p></details>
@@ -403,9 +410,9 @@ export default function VideoEditingCourseAhmedabad() {
               </div>
             </div>
           </section>
-          <section style={{paddingTop: 0}}>
+          <section style={{ paddingTop: 0 }}>
             <div className="wrap">
-              <div className="center" style={{marginBottom: 40}}><span className="eyebrow">Visit us</span><h2>3 centres in Ahmedabad</h2></div>
+              <div className="center" style={{ marginBottom: 40 }}><span className="eyebrow">Visit us</span><h2>3 centres in Ahmedabad</h2></div>
               <div className="grid g3">
                 <div className="loc"><h3>Naranpura</h3><p>306, 3rd Floor, Aarambh Complex, Ankur Cross Road, Naranpura, Ahmedabad 380013</p>
                   <div className="acts"><a href="tel:+917600090003">Call</a><a className="wa" href="https://wa.me/917600090003?text=Hi%2C%20I%20want%20to%20know%20about%20the%20video%20editing%20course">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=Arena+Animation+Naranpura+Ahmedabad" target="_blank" rel="noopener">Directions</a></div></div>
