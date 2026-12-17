@@ -1,6 +1,5 @@
 import './thank-you.css';
-import ThankYouScripts from '@/components/ThankYouScripts';
-
+import ThankYouScripts from '../../components/ThankYouScripts';
 export const metadata = {
   title: 'Thank You | Arena Animation Ahmedabad',
   robots: { index: false, follow: false },
