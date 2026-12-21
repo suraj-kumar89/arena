@@ -5,7 +5,7 @@ export const metadata = {
   title: 'Video Editing Course in Ahmedabad | Arena Animation',
   description: 'Video editing course in Ahmedabad at Arena Animation. Learn editing and motion graphics hands on, build your portfolio and get placement assistance. Book free career counselling.',
   robots: { index: false, follow: false },
-  alternates: { canonical: 'https://arena-animation.in/lp/video-editing-course-ahmedabad/' },
+  alternates: { canonical: 'https://arenanaranpura.com/video-editing-course-ahmedabad/' },
 };
 
 export default function VideoEditingCourseAhmedabad() {

@@ -1,5 +1,5 @@
 
-import VideoEditingCourseAhmedabad from "./lp/video-editing-course-ahmedabad/page";
+import VideoEditingCourseAhmedabad from "./(lp)/video-editing-course-ahmedabad/page";
 
 export const metadata = {
   title: "Video Editing Course in Ahmedabad | Arena Animation",
