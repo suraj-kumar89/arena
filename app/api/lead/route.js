@@ -1,5 +1,5 @@
 
-import nodemailer from 'nodemailer';
+import { Resend } from 'resend';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -30,38 +30,17 @@ const TRACKING = [
   ['fbclid', 'Meta click ID (fbclid)'],
 ];
 
-const clip = (v, n = 300) => String(v ?? '').trim().slice(0, n);
+const clip = (v, n = 300) =>
+  String(v ?? '').trim().slice(0, n);
 
 const esc = (s) =>
-  s.replace(/[&<>"']/g, (c) => ({
+  String(s ?? '').replace(/[&<>"']/g, (c) => ({
     '&': '&amp;',
     '<': '&lt;',
     '>': '&gt;',
     '"': '&quot;',
     "'": '&#39;',
   }[c]));
-
-function transport() {
-  if (process.env.SMTP_HOST) {
-    return nodemailer.createTransport({
-      host: process.env.SMTP_HOST,
-      port: Number(process.env.SMTP_PORT || 465),
-      secure: String(process.env.SMTP_SECURE ?? 'true') === 'true',
-      auth: process.env.SMTP_USER
-        ? {
-            user: process.env.SMTP_USER,
-            pass: process.env.SMTP_PASS,
-          }
-        : undefined,
-    });
-  }
-
-  if (process.env.NODE_ENV !== 'production') {
-    return nodemailer.createTransport({ jsonTransport: true });
-  }
-
-  return null;
-}
 
 async function submitToHubSpot({
   firstName,
@@ -81,7 +60,7 @@ async function submitToHubSpot({
 
   const context = {
     pageUri: clip(body.page_url, 1000),
-    pageName: 'Arena Animation - Video Editing Course',
+    pageName: 'Arena Animation - Course Enquiry',
   };
 
   if (body.hutk) {
@@ -115,7 +94,13 @@ async function submitToHubSpot({
 
   if (!response.ok) {
     const errorText = await response.text();
-    console.error('HubSpot submission failed:', response.status, errorText);
+
+    console.error(
+      'HubSpot submission failed:',
+      response.status,
+      errorText
+    );
+
     throw new Error(`HubSpot submission failed: ${response.status}`);
   }
 }
@@ -127,13 +112,19 @@ async function sendCentreEmail({
   centre,
   body,
 }) {
-  const mailer = transport();
+  const apiKey = process.env.RESEND_API_KEY;
+  const from = process.env.RESEND_FROM_EMAIL;
+  const to = CENTRE_EMAILS[centre];
 
-  if (!mailer) {
-    throw new Error('SMTP is not configured');
+  if (!apiKey || !from) {
+    throw new Error('Resend API key or sender email is not configured');
   }
 
-  const to = CENTRE_EMAILS[centre];
+  if (!to) {
+    throw new Error('Invalid centre email recipient');
+  }
+
+  const resend = new Resend(apiKey);
 
   const when = new Date().toLocaleString('en-GB', {
     timeZone: 'Asia/Kolkata',
@@ -161,7 +152,7 @@ async function sendCentreEmail({
 
   const table = (title, rows) => `
     <h3 style="font:600 15px Arial,sans-serif;margin:22px 0 8px;color:#111">
-      ${title}
+      ${esc(title)}
     </h3>
     <table cellpadding="8" cellspacing="0"
       style="border-collapse:collapse;width:100%;max-width:560px;font:14px Arial,sans-serif">
@@ -183,13 +174,15 @@ async function sendCentreEmail({
       <p style="font-size:16px;margin:0 0 6px">
         <b>New lead for Arena Animation ${esc(centre)}</b>
       </p>
+
       <p style="margin:0;color:#555">
         Please call within the hour.
         <a href="tel:+91${phone}">Call +91 ${phone}</a>
       </p>
+
       ${table('Lead details', leadRows)}
       ${table('Ad and UTM details', trackRows)}
-      ${table('Page', pageRows)}
+      ${table('Page details', pageRows)}
     </div>
   `;
 
@@ -201,21 +194,31 @@ async function sendCentreEmail({
     'Ad and UTM details',
     ...trackRows.map(([key, value]) => `${key}: ${value}`),
     '',
+    'Page details',
     ...pageRows.map(([key, value]) => `${key}: ${value}`),
   ].join('\n');
 
-  const info = await mailer.sendMail({
-    from: process.env.MAIL_FROM || process.env.SMTP_USER,
-    to,
+  const { data, error } = await resend.emails.send({
+    from,
+    to: [to],
     cc: process.env.LEAD_CC || undefined,
     subject: `New lead: ${name}, ${course}, ${centre}`,
     text,
     html,
   });
 
-  if (info.message && !process.env.SMTP_HOST) {
-    console.log('[lead email, dev only]\n', info.message.toString());
+  if (error) {
+    console.error('Resend email failed:', error);
+    throw new Error(error.message || 'Resend email failed');
   }
+
+  console.log('Resend email accepted:', {
+    id: data?.id,
+    centre,
+    recipient: to,
+  });
+
+  return data;
 }
 
 export async function POST(req) {
@@ -224,6 +227,13 @@ export async function POST(req) {
   try {
     body = await req.json();
   } catch {
+    return Response.json(
+      { ok: false, error: 'bad_request' },
+      { status: 400 }
+    );
+  }
+
+  if (!body || typeof body !== 'object' || Array.isArray(body)) {
     return Response.json(
       { ok: false, error: 'bad_request' },
       { status: 400 }
@@ -274,9 +284,7 @@ export async function POST(req) {
     );
   }
 
-  // HubSpot has accepted the lead. Send the existing centre email.
-  let emailSent = true;
-
+  // HubSpot accepted the lead. Now notify the selected centre.
   try {
     await sendCentreEmail({
       name,
@@ -285,14 +293,19 @@ export async function POST(req) {
       centre,
       body,
     });
-  } catch (error) {
-    emailSent = false;
-    console.error('Centre lead email failed:', error);
-  }
 
-  return Response.json({
-    ok: true,
-    hubspot: true,
-    email_sent: emailSent,
-  });
+    return Response.json({
+      ok: true,
+      hubspot: true,
+      email_sent: true,
+    });
+  } catch (error) {
+    console.error('Centre lead email failed:', error);
+
+    return Response.json({
+      ok: true,
+      hubspot: true,
+      email_sent: false,
+    });
+  }
 }
